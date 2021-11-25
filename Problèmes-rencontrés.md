@@ -13,7 +13,7 @@ Impossibilité de créer un conteneur Docker à l'aide d'un script.
 Créer manuellement le conteneur Docker avec Postgres.
 - Source  
 https://stackoverflow.com/questions/51403991/springboot-postgres-failed-to-determine-a-suitable-driver-class
-# Partie Controller Persistance
+# Partie Controller Persistence
 ## NullPointerException
 - Origine  
 Il manque un paramètre pour le remplissage de la base de données.
