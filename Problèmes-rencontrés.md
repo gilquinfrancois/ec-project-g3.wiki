@@ -16,5 +16,8 @@ https://stackoverflow.com/questions/51403991/springboot-postgres-failed-to-deter
 # Partie Controller Persistance
 ## NullPointerException
 - Origine
+Il manque un paramètre pour le remplissage de la base de donnée
 - Résolution
+Ajouter le parametre manquant (ici, l'ID)
 - Source
+Tricarico Gianni
