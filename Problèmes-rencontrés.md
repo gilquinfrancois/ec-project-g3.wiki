@@ -15,9 +15,9 @@ Creer manuellement le conteneur Docker avec Postgress
 https://stackoverflow.com/questions/51403991/springboot-postgres-failed-to-determine-a-suitable-driver-class
 # Partie Controller Persistance
 ## NullPointerException
-- Origine
+- Origine  
 Il manque un paramètre pour le remplissage de la base de donnée
-- Résolution
+- Résolution  
 Ajouter le parametre manquant (ici, l'ID)
-- Source
+- Source  
 Tricarico Gianni
