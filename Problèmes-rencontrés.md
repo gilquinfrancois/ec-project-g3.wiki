@@ -21,3 +21,8 @@ Il manque un paramètre pour le remplissage de la base de données.
 Ajouter le paramètre manquant (ici, l'ID).
 - Source  
 Tricarico Gianni
+# Partie déploiement Heroku
+## Build Failed
+- Origine
+- Resolution
+- Source
