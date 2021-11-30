@@ -24,8 +24,8 @@ Tricarico Gianni
 # Partie déploiement Heroku
 ## Build Failed
 - Origine  
-Une classe s'est auto générer
+Une classe s'est auto générée
 - Résolution  
-Supprimer la classe auto générer
+Supprimer la classe auto générée
 - Source  
 Tricarico Gianni
