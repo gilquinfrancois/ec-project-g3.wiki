@@ -23,9 +23,9 @@ Ajouter le paramètre manquant (ici, l'ID).
 Tricarico Gianni
 # Partie déploiement Heroku
 ## Build Failed
-- Origine
+- Origine  
 Une classe s'est auto générer
-- Résolution
+- Résolution  
 Supprimer la classe auto générer
-- Source
-Code de monsieur tricarico
+- Source  
+Tricarico Gianni
