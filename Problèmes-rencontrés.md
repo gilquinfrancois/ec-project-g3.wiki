@@ -24,5 +24,8 @@ Tricarico Gianni
 # Partie déploiement Heroku
 ## Build Failed
 - Origine
-- Resolution
+Une classe s'est auto générer
+- Résolution
+Supprimer la classe auto générer
 - Source
+Code de monsieur tricarico
